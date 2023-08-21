@@ -6,10 +6,11 @@
 1. digite htnl e escolha a opcao html 5
 1. Aps isso cole o codigo do W3school:
 
- ` <h2>Meu primeiro JavaScript Data e Hora!</h2>
+ `<h2>Meu primeiro JavaScript Data e Hora!</h2>`
 
-<button type="button"
-onclick="ola()">
-Aperte meu botão.</button>
+`<button type="button"`
+`onclick="ola()">`
+`Aperte meu botão.</button>`
 
-<p id="ola">...</p>`
+`<p id="ola">...</p>`
+
