@@ -14,3 +14,10 @@
 
 `<p id="ola">...</p>`
 
+1. depois crie uma nova pasta "script.js" e adicione o seguinte codigo:
+
+`function ola(){
+    document.getElementById('ola').innerHTML = "Ola Mundo";
+}`
+
+
