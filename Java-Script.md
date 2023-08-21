@@ -20,4 +20,6 @@
     document.getElementById('ola').innerHTML = "Ola Mundo";
 }`
 
+1. apos isso link o script.js ao index.html com o codigo:
 
+`<script src="script.js"></script>`
